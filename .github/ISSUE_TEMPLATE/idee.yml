@@ -1,6 +1,5 @@
 name: 💡 Idee vorschlagen
 description: Etwas, das Kairo noch können sollte
-title: ""
 labels: ["enhancement"]
 body:
   - type: textarea

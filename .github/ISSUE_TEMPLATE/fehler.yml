@@ -1,6 +1,5 @@
 name: 🐞 Fehler melden
 description: Etwas an Kairo klappt nicht
-title: ""
 labels: ["bug"]
 body:
   - type: markdown
