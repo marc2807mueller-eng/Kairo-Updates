@@ -1,0 +1,13 @@
+name: 💡 Idee vorschlagen
+description: Etwas, das Kairo noch können sollte
+title: ""
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Was soll Kairo können?
+      description: Schreib gern dazu, was du dafür sagen möchtest. Diese Seite ist öffentlich.
+      placeholder: Ich würde gern sagen „…“, und dann soll Kairo …
+    validations:
+      required: true

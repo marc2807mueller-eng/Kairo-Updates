@@ -1,0 +1,33 @@
+name: 🐞 Fehler melden
+description: Etwas an Kairo klappt nicht
+title: ""
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Melden! **Diese Seite ist öffentlich.** Schreib keine Passwörter, Schlüssel, Adressen oder Namen hinein.
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du gemacht oder gesagt, was sollte passieren, und was ist stattdessen passiert?
+      placeholder: Ich habe „Spiel Musik“ gesagt, aber …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Kairo-Version
+      description: Steht oben im Bedienfeld neben „Kairo“.
+      placeholder: "9.11"
+  - type: input
+    id: system
+    attributes:
+      label: System
+      placeholder: Windows 11 oder Fedora 45
+  - type: textarea
+    id: bericht
+    attributes:
+      label: Fehlerbericht (freiwillig)
+      description: Kairo legt ihn unter Erweiterungen › Selbstdiagnose › „Fehler melden“ in den Download-Ordner. Lies kurz drüber und zieh die Datei dann hier hinein.
